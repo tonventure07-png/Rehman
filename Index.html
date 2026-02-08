@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RehmanEditzzz| Cinematic Video Editor</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#0b0b0f;color:#e6e6e6;font-family:Inter,system-ui;line-height:1.7}
+section{padding:100px 8vw;opacity:0;transform:translateY(40px);transition:1s ease}
+section.visible{opacity:1;transform:translateY(0)}
+h1,h2,h3{font-family:Cinzel,serif;letter-spacing:1px}
+a{text-decoration:none;color:inherit}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at center,#1a1a24,#0b0b0f 60%);transform:translateY(var(--p));transition:0.1s}
+.hero-content{position:relative;z-index:2;max-width:900px}
+.hero h1{font-size:clamp(3rem,6vw,5rem);margin-bottom:20px;color:#f5e6b8}
+.hero h3{font-weight:400;margin-bottom:20px;color:#d4c28a}
+.hero p{max-width:700px;margin:0 auto 40px;color:#bdbdbd}
+.buttons{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 34px;border:1px solid #c9b26d;color:#c9b26d;font-size:0.9rem;letter-spacing:2px;transition:0.4s;border-radius:40px;position:relative}
+.btn:hover{box-shadow:0 0 25px rgba(201,178,109,0.6);background:#c9b26d;color:#0b0b0f}
+.section-title{text-align:center;font-size:2.2rem;margin-bottom:40px;color:#f0e2b0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+.card{padding:30px;border:1px solid #1f1f2a;border-radius:20px;background:rgba(255,255,255,0.02);transition:0.4s}
+.card:hover{box-shadow:0 0 30px rgba(201,178,109,0.25);transform:translateY(-6px)}
+.card h4{margin-bottom:10px;color:#e9d79b;font-weight:600}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.price-card{padding:40px;border-radius:24px;border:1px solid #2a2a36;background:rgba(255,255,255,0.03);text-align:center}
+.price-card h3{margin-bottom:10px;color:#f0df9c}
+.price{font-size:1.6rem;margin:20px 0;color:#c9b26d}
+.price-card ul{list-style:none;margin:20px 0}
+.price-card li{margin:10px 0;color:#cfcfcf}
+.note{text-align:center;margin-top:30px;color:#9a9a9a}
+.contact{text-align:center}
+.contact p{margin:20px 0;font-size:1.1rem;color:#d6d6d6}
+footer{text-align:center;padding:40px;color:#777}
+@media(max-width:600px){
+section{padding:80px 6vw}
+.hero h1{font-size:2.6rem}
+}
+</style>
+</head>
+<body>
+
+<section class="hero visible">
+<div class="hero-content">
+<h1>RehmanEditz</h1>
+<h3>Cinematic Video Editor | Film Look Specialist</h3>
+<p>Turning raw footage into emotional, movie-style visuals.</p>
+<div class="buttons">
+<a href="#showreel" class="btn">Watch Showreel</a>
+<a href="mailto:rehmaneditzzz@gmail.com" class="btn">Hire Me</a>
+</div>
+</div>
+</section>
+
+<section id="showreel">
+<h2 class="section-title">Cinematic Work Showcase</h2>
+<p style="max-width:800px;margin:0 auto;text-align:center;color:#bfbfbf">
+I craft film-style edits focused on mood, emotion, storytelling, and cinematic color science, transforming footage into immersive visual narratives.
+</p>
+</section>
+
+<section>
+<h2 class="section-title">Projects & Experience</h2>
+<div class="grid">
+<div class="card"><h4>Wedding Films</h4></div>
+<div class="card"><h4>Cinematic Story Videos</h4></div>
+<div class="card"><h4>Car Cinematic Edits</h4></div>
+<div class="card"><h4>Scenery & Landscape Visuals</h4></div>
+<div class="card"><h4>Nature Films</h4></div>
+<div class="card"><h4>Poetic & Emotional Edits</h4></div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Skills</h2>
+<div class="grid">
+<div class="card"><h4>Cinematic Editing</h4></div>
+<div class="card"><h4>Professional Color Grading</h4></div>
+<div class="card"><h4>Custom LUT Creation</h4></div>
+<div class="card"><h4>Film Look Conversion</h4></div>
+<div class="card"><h4>Story-driven Pacing</h4></div>
+<div class="card"><h4>Sound Sync</h4></div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Editing Philosophy</h2>
+<p style="max-width:800px;margin:0 auto;text-align:center;color:#c7c7c7">
+Every edit is approached like cinema, shaping mood, emotion, rhythm, and visual depth to tell a story that feels immersive and timeless.
+</p>
+</section>
+
+<section>
+<h2 class="section-title">About</h2>
+<p style="max-width:850px;margin:0 auto;text-align:center;color:#cfcfcf">
+Abdul Rehman is a cinematic video editor specializing in emotional storytelling, film-inspired visuals, and advanced color grading techniques. His work focuses on transforming ordinary footage into compelling cinematic experiences with depth, mood, and narrative flow.
+</p>
+</section>
+
+<section>
+<h2 class="section-title">Editing Packages</h2>
+<div class="pricing">
+<div class="price-card">
+<h3>Premium Cinematic Editing Bundle</h3>
+<div class="price">₹3500</div>
+<ul>
+<li>Cinematic edit</li>
+<li>Professional color grading</li>
+<li>Film look conversion</li>
+<li>Sound sync</li>
+<li>Story pacing</li>
+</ul>
+<a href="mailto:rehmaneditzzz@gmail.com" class="btn">Hire Now</a>
+</div>
+<div class="price-card">
+<h3>Standard Cinematic Edit</h3>
+<div class="price">Negotiable</div>
+<ul>
+<li>Cinematic style edit</li>
+<li>Basic color correction</li>
+<li>Mood enhancement</li>
+</ul>
+<a href="mailto:rehmaneditzzz@gmail.com" class="btn">Hire Now</a>
+</div>
+<div class="price-card">
+<h3>Custom Project Package</h3>
+<div class="price">Negotiable</div>
+<ul>
+<li>Weddings</li>
+<li>Short films</li>
+<li>Car cinematics</li>
+<li>Creative projects</li>
+</ul>
+<a href="mailto:rehmaneditzzz@gmail.com" class="btn">Hire Now</a>
+</div>
+</div>
+<p class="note">Final pricing may vary based on footage length and complexity.</p>
+</section>
+
+<section class="contact">
+<h2 class="section-title">Let's Create Something Cinematic</h2>
+<p>rehmaneditzzz@gmail.com</p>
+<a href="mailto:rehmaneditzzz@gmail.com" class="btn">Send Your Footage</a>
+</section>
+
+<footer>
+© 2026 RehmanEditz
+</footer>
+
+<script>
+const sections=document.querySelectorAll("section")
+const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add("visible")})},{threshold:0.15})
+sections.forEach(s=>io.observe(s))
+window.addEventListener("scroll",()=>{document.documentElement.style.setProperty("--p",window.scrollY*0.2+"px")})
+</script>
+
+</body>
+</html>
